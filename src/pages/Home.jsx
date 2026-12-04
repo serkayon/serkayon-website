@@ -182,7 +182,7 @@ transition={{
     textOrientation: "mixed",
   }}
 >
-  Contact Us1
+  Contact Us
 </button>
       <HeroSection />
 
